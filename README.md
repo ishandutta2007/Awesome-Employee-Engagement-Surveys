@@ -2,7 +2,7 @@
 
 # Awesome-Employee-Engagement-Surveys
 
-# Top Employee-Driven Payroll Ecosystem
+## Top Employee-Driven Payroll Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Employee-Verified Payroll, Pre-Payday Error Resolution & Self-Hosted Payroll Platforms*  
