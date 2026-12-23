@@ -43,65 +43,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Deel Engage (Surveys & Feedback)](https://deel.com)**  
-
-  Global HR and people enablement suite featuring automated Slack/Teams employee pulse surveys, 360-degree peer feedback cycles, eNPS tracking, and AI-assisted sentiment summaries.
-
-
-
-- **[Culture Amp](https://cultureamp.com)**  
-
-  Leading employee experience platform offering science-backed engagement survey templates, eNPS benchmarks, heatmap analytics, and guided manager action plans.
-
-
-
-- **[Qualtrics EmployeeXM](https://qualtrics.com)**  
-
-  Enterprise employee listening and experience management platform featuring lifecycle surveys (onboarding to exit), predictive attrition analytics, and multi-language sentiment analysis.
-
-
-
-- **[SurveyMonkey](https://surveymonkey.com)**  
-
-  Ubiquitous cloud survey platform providing validated HR and employee satisfaction templates, anonymous collector links, automated reminders, and cross-tabulated reporting.
-
-
-
-- **[Typeform](https://typeform.com)**  
-
-  Conversational form and survey builder known for its one-question-at-a-time interface, conditional logic jumps, and high employee completion rates.
-
-
-
-- **[Microsoft Viva Glint](https://microsoft.com)**  
-
-  People-science-driven employee engagement platform integrated into Microsoft 365 and Teams for continuous pulse surveys, manager dashboards, and organizational health insights.
-
-
-
-- **[Workday Peakon Employee Voice](https://workday.com)**  
-
-  Continuous employee listening SaaS utilizing intelligent question rotation, real-time engagement dashboards, confidential two-way comment threads, and benchmark comparisons.
-
-
-
-- **[Workleap Officevibe](https://workleap.com)**  
-
-  Team-centric employee engagement tool combining weekly automated pulse surveys, anonymous feedback boxes, eNPS tracking, and 1-on-1 meeting agendas.
-
-
-
-- **[TINYpulse (by WebMD Health Services)](https://tinypulse.com)**  
-
-  Employee engagement and recognition platform centered on quick recurring pulse questions, anonymous suggestions, and peer-to-peer "Cheers for Peers" shout-outs.
-
-
-
-- **[Lattice Engagement](https://lattice.com)**  
-
-  People management platform uniting eNPS and custom engagement surveys with OKRs, 360-degree performance reviews, and AI-powered comment theme analysis.
+| Product | Description | Starting Price | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| --- | --- | --- | --- | --- |
+| **[Microsoft Viva Glint](https://microsoft.com)** | People-science-driven employee engagement platform integrated into Microsoft 365 and Teams for continuous pulse surveys, manager dashboards, and organizational health insights. | **$2.00–$2.10/user/month** (billed annually; $12/user/month for full Viva Suite) | No self-serve free tier; **90-day admin-led trial** (capped at ~50 licenses) via Microsoft sales | **$3.40T** market cap (~$331.84B annual revenue) |
+| **[Workday Peakon Employee Voice](https://workday.com)** | Continuous employee listening SaaS utilizing intelligent question rotation, real-time engagement dashboards, confidential two-way comment threads, and benchmark comparisons. | **~$13–$17+/user/year** (annual enterprise contract) | No self-serve free tier; **90-day risk-free pilot trial** via select partners/sales | **$39.4B** market cap (~$9.5B annual revenue) |
+| **[Deel Engage (Surveys & Feedback)](https://deel.com)** | Global HR and people enablement suite featuring automated Slack/Teams employee pulse surveys, 360-degree peer feedback cycles, eNPS tracking, and AI-assisted sentiment summaries. | **~$20/worker/month** add-on (on top of Deel Core $5/employee/month) | No free trial for Engage add-on; **free Deel HRIS tier** available for small teams | **$17.3B** valuation ($1.4B–$1.5B+ ARR) |
+| **[Qualtrics EmployeeXM](https://qualtrics.com)** | Enterprise employee listening and experience management platform featuring lifecycle surveys (onboarding to exit), predictive attrition analytics, and multi-language sentiment analysis. | **~$15,000+/year** (annual enterprise contract) | No self-serve free trial for EmployeeXM; basic Qualtrics Surveys free tier (limited questions/responses) & **30-day Strategic Research trial** | **$13B** valuation (2023 buyout; ~$1.5B annual revenue) |
+| **[Lattice Engagement](https://lattice.com)** | People management platform uniting eNPS and custom engagement surveys with OKRs, 360-degree performance reviews, and AI-powered comment theme analysis. | **$4/user/month** billed annually ($4,000/year minimum spend) | No free tier or self-serve free trial (custom sales demo & interactive website tour only) | **$3B** valuation (~$120M–$140M+ ARR) |
+| **[TINYpulse (by WebMD Health Services)](https://tinypulse.com)** | Employee engagement and recognition platform centered on quick recurring pulse questions, anonymous suggestions, and peer-to-peer "Cheers for Peers" shout-outs. | **~$5/user/month** (custom quote based on headcount & modules) | No free tier or self-serve free trial (free live demo upon request) | **$2.8B** parent WebMD valuation (~$600M–$1B annual revenue) |
+| **[Culture Amp](https://cultureamp.com)** | Leading employee experience platform offering science-backed engagement survey templates, eNPS benchmarks, heatmap analytics, and guided manager action plans. | **~$3,300+/year** (annual quote based on headcount tier, e.g., <200 employees) | No free tier or self-serve free trial (custom sales demo only) | **$1.5B** valuation (~$177M–$190M+ ARR) |
+| **[SurveyMonkey](https://surveymonkey.com)** | Ubiquitous cloud survey platform providing validated HR and employee satisfaction templates, anonymous collector links, automated reminders, and cross-tabulated reporting. | **$39/month** billed annually (Advantage) or **$99/month** (Standard Monthly) | **Free-forever Basic plan**: max 10 questions/survey, ~25 viewable responses, no data export | **$1.5B** valuation (2023 buyout; ~$481M–$500M+ annual revenue) |
+| **[Typeform](https://typeform.com)** | Conversational form and survey builder known for its one-question-at-a-time interface, conditional logic jumps, and high employee completion rates. | **$28/month** billed annually ($39/month monthly) for Basic (100 responses/mo) | **Free-forever plan**: unlimited forms, capped at **10 responses/month** across entire account, Typeform branding | **$935M** valuation (~$70M–$90M+ ARR) |
+| **[Workleap Officevibe](https://workleap.com)** | Team-centric employee engagement tool combining weekly automated pulse surveys, anonymous feedback boxes, eNPS tracking, and 1-on-1 meeting agendas. | **$4,999/year** base + **$32/manager/month** (Standard plan) | Forever-free tier discontinued; **14-day free trial** only | **~$100M–$250M** ARR ($93.3M PE backing) |
 
 
 
