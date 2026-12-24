@@ -58,7 +58,7 @@ The global **Employee Engagement Software** market is estimated at **$1.5 billio
 
 ## 🔓 Open-Source GitHub Projects
 
-*Sorted by GitHub Stars_Count (descending).*
+*Sorted by GitHub_Stars_Count (descending).*
 
 - **[n8n](https://github.com/n8n-io/n8n)** [![GitHub_Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Self-hostable workflow automation tool used to schedule recurring Slack/Mattermost/Teams pulse survey links and aggregate anonymous responses into HR databases.
