@@ -58,75 +58,75 @@ The global **Employee Engagement Software** market is estimated at **$1.5 billio
 
 ## 🔓 Open-Source GitHub Projects
 
-*Sorted by GitHub star count (descending).*
+*Sorted by GitHub Stars_Count (descending).*
 
-- **[n8n](https://github.com/n8n-io/n8n)** [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
+- **[n8n](https://github.com/n8n-io/n8n)** [![GitHub_Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Self-hostable workflow automation tool used to schedule recurring Slack/Mattermost/Teams pulse survey links and aggregate anonymous responses into HR databases.
 
-- **[Apache Superset](https://github.com/apache/superset)** [![GitHub stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
+- **[Apache Superset](https://github.com/apache/superset)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
   Open-source Business Intelligence platform commonly connected to survey databases to calculate eNPS scores, department heatmaps, and longitudinal engagement trends.
 
-- **[NocoDB](https://github.com/nocodb/nocodb)** [![GitHub stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
+- **[NocoDB](https://github.com/nocodb/nocodb)** [![GitHub_Stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
   Open-source Airtable alternative that transforms PostgreSQL or MySQL into a smart collaborative database with shareable anonymous survey forms, rollups, and department views.
 
-- **[Metabase](https://github.com/metabase/metabase)** [![GitHub stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
+- **[Metabase](https://github.com/metabase/metabase)** [![GitHub_Stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
   Open-source BI and analytics dashboarding tool ideal for People Ops teams to visualize eNPS trends, pulse response rates, and anonymized team sentiment.
 
-- **[Discourse](https://github.com/discourse/discourse)** [![GitHub stars](https://img.shields.io/github/stars/discourse/discourse?style=social&color=white)](https://github.com/discourse/discourse/stargazers)  
+- **[Discourse](https://github.com/discourse/discourse)** [![GitHub_Stars](https://img.shields.io/github/stars/discourse/discourse?style=social&color=white)](https://github.com/discourse/discourse/stargazers)  
   Modern open-source community and internal discussion platform supporting anonymous/staff-only Q&A categories, sentiment polls, and company-wide town-hall feedback threads.
 
-- **[Mattermost](https://github.com/mattermost/mattermost)** [![GitHub stars](https://img.shields.io/github/stars/mattermost/mattermost?style=social&color=white)](https://github.com/mattermost/mattermost/stargazers)  
+- **[Mattermost](https://github.com/mattermost/mattermost)** [![GitHub_Stars](https://img.shields.io/github/stars/mattermost/mattermost?style=social&color=white)](https://github.com/mattermost/mattermost/stargazers)  
   High-security open-source workplace messaging hub supporting anonymous pulse polls, scheduled check-in reminders, and confidential HR feedback channels.
 
-- **[Activepieces](https://github.com/activepieces/activepieces)** [![GitHub stars](https://img.shields.io/github/stars/activepieces/activepieces?style=social&color=white)](https://github.com/activepieces/activepieces/stargazers)  
+- **[Activepieces](https://github.com/activepieces/activepieces)** [![GitHub_Stars](https://img.shields.io/github/stars/activepieces/activepieces?style=social&color=white)](https://github.com/activepieces/activepieces/stargazers)  
   Open-source no-code automation engine connecting HRIS employee onboarding/exit events to automated survey triggers and sentiment notifications.
 
-- **[Formbricks](https://github.com/formbricks/formbricks)** [![GitHub stars](https://img.shields.io/github/stars/formbricks/formbricks?style=social&color=white)](https://github.com/formbricks/formbricks/stargazers)  
+- **[Formbricks](https://github.com/formbricks/formbricks)** [![GitHub_Stars](https://img.shields.io/github/stars/formbricks/formbricks?style=social&color=white)](https://github.com/formbricks/formbricks/stargazers)  
   Flagship open-source experience management and survey platform offering no-code survey builders, eNPS blocks, conditional logic, link surveys, and targeted internal web/app micro-surveys.
 
-- **[Frappe HRMS](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+- **[Frappe HRMS](https://github.com/frappe/hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
   Complete open-source Human Resource Management suite featuring employee feedback cycles, 360-degree self/manager appraisals, goal tracking, and organizational hierarchy reporting.
 
-- **[HeyForm](https://github.com/heyform/heyform)** [![GitHub stars](https://img.shields.io/github/stars/heyform/heyform?style=social&color=white)](https://github.com/heyform/heyform/stargazers)  
+- **[HeyForm](https://github.com/heyform/heyform)** [![GitHub_Stars](https://img.shields.io/github/stars/heyform/heyform?style=social&color=white)](https://github.com/heyform/heyform/stargazers)  
   Modern, self-hosted open-source conversational form and survey builder (Typeform alternative) featuring multi-step layouts, logic jumps, hidden fields for department segmentation, and analytics.
 
-- **[HumHub](https://github.com/humhub/humhub)** [![GitHub stars](https://img.shields.io/github/stars/humhub/humhub?style=social&color=white)](https://github.com/humhub/humhub/stargazers)  
+- **[HumHub](https://github.com/humhub/humhub)** [![GitHub_Stars](https://img.shields.io/github/stars/humhub/humhub?style=social&color=white)](https://github.com/humhub/humhub/stargazers)  
   Self-hosted open-source social intranet platform featuring internal polls, department spaces, and employee engagement streams.
 
-- **[Baserow](https://github.com/baserow/baserow)** [![GitHub stars](https://img.shields.io/github/stars/baserow/baserow?style=social&color=white)](https://github.com/baserow/baserow/stargazers)  
+- **[Baserow](https://github.com/baserow/baserow)** [![GitHub_Stars](https://img.shields.io/github/stars/baserow/baserow?style=social&color=white)](https://github.com/baserow/baserow/stargazers)  
   Open-source no-code database platform featuring customizable public/internal survey forms that pipe responses directly into structured tables for HR analytics.
 
-- **[SurveyJS](https://github.com/surveyjs/survey-library)** [![GitHub stars](https://img.shields.io/github/stars/surveyjs/survey-library?style=social&color=white)](https://github.com/surveyjs/survey-library/stargazers)  
+- **[SurveyJS](https://github.com/surveyjs/survey-library)** [![GitHub_Stars](https://img.shields.io/github/stars/surveyjs/survey-library?style=social&color=white)](https://github.com/surveyjs/survey-library/stargazers)  
   Comprehensive open-source JavaScript survey and form rendering library supporting React, Angular, Vue, and vanilla JS with complex branching, rating scales, and JSON schema storage.
 
-- **[OpnForm](https://github.com/JhumanJ/OpnForm)** [![GitHub stars](https://img.shields.io/github/stars/JhumanJ/OpnForm?style=social&color=white)](https://github.com/JhumanJ/OpnForm/stargazers)  
+- **[OpnForm](https://github.com/JhumanJ/OpnForm)** [![GitHub_Stars](https://img.shields.io/github/stars/JhumanJ/OpnForm?style=social&color=white)](https://github.com/JhumanJ/OpnForm/stargazers)  
   Clean, fast open-source form and survey builder built with Laravel and Vue offering an intuitive Notion/Tally-style creation experience, conditional logic, and webhook notifications.
 
-- **[LimeSurvey](https://github.com/LimeSurvey/LimeSurvey)** [![GitHub stars](https://img.shields.io/github/stars/LimeSurvey/LimeSurvey?style=social&color=white)](https://github.com/LimeSurvey/LimeSurvey/stargazers)  
+- **[LimeSurvey](https://github.com/LimeSurvey/LimeSurvey)** [![GitHub_Stars](https://img.shields.io/github/stars/LimeSurvey/LimeSurvey?style=social&color=white)](https://github.com/LimeSurvey/LimeSurvey/stargazers)  
   Mature, enterprise-grade open-source online survey and statistical research platform supporting 80+ languages, token-based anonymous access control, quota management, and longitudinal exports.
 
-- **[OhMyForm](https://github.com/ohmyform/ohmyform)** [![GitHub stars](https://img.shields.io/github/stars/ohmyform/ohmyform?style=social&color=white)](https://github.com/ohmyform/ohmyform/stargazers)  
+- **[OhMyForm](https://github.com/ohmyform/ohmyform)** [![GitHub_Stars](https://img.shields.io/github/stars/ohmyform/ohmyform?style=social&color=white)](https://github.com/ohmyform/ohmyform/stargazers)  
   Open-source conversational survey builder inspired by Typeform supporting embeddable widgets, custom branding, logic jumps, and self-hosted data sovereignty.
 
-- **[Parabol](https://github.com/ParabolInc/parabol)** [![GitHub stars](https://img.shields.io/github/stars/ParabolInc/parabol?style=social&color=white)](https://github.com/ParabolInc/parabol/stargazers)  
+- **[Parabol](https://github.com/ParabolInc/parabol)** [![GitHub_Stars](https://img.shields.io/github/stars/ParabolInc/parabol?style=social&color=white)](https://github.com/ParabolInc/parabol/stargazers)  
   Open-source agile meeting and team check-in platform combining anonymous icebreakers, sentiment pulse checks, retrospective grouping, and Slack/Jira integrations.
 
-- **[Decidim](https://github.com/decidim/decidim)** [![GitHub stars](https://img.shields.io/github/stars/decidim/decidim?style=social&color=white)](https://github.com/decidim/decidim/stargazers)  
+- **[Decidim](https://github.com/decidim/decidim)** [![GitHub_Stars](https://img.shields.io/github/stars/decidim/decidim?style=social&color=white)](https://github.com/decidim/decidim/stargazers)  
   Comprehensive open-source participatory democracy and organizational consultation platform supporting structured surveys, proposals, assemblies, and anonymous voting.
 
-- **[Horilla HRMS](https://github.com/horilla-opensource/horilla)** [![GitHub stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
+- **[Horilla HRMS](https://github.com/horilla-opensource/horilla)** [![GitHub_Stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
   Modern open-source HR management platform built on Python/Django supporting employee feedback surveys, OKR/performance reviews, departmental analytics, and self-service portals.
 
-- **[Pol.is](https://github.com/compdemocracy/polis)** [![GitHub stars](https://img.shields.io/github/stars/compdemocracy/polis?style=social&color=white)](https://github.com/compdemocracy/polis/stargazers)  
+- **[Pol.is](https://github.com/compdemocracy/polis)** [![GitHub_Stars](https://img.shields.io/github/stars/compdemocracy/polis?style=social&color=white)](https://github.com/compdemocracy/polis/stargazers)  
   Open-source real-time system for gathering, analyzing, and clustering what large groups of employees or citizens think in their own words using opinion-group machine learning.
 
-- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
+- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub_Stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
   Widely deployed open-source HR information system providing employee directory segmentation, performance feedback modules, and customizable internal HR workflows.
 
-- **[Nextcloud Forms](https://github.com/nextcloud/forms)** [![GitHub stars](https://img.shields.io/github/stars/nextcloud/forms?style=social&color=white)](https://github.com/nextcloud/forms/stargazers)  
+- **[Nextcloud Forms](https://github.com/nextcloud/forms)** [![GitHub_Stars](https://img.shields.io/github/stars/nextcloud/forms?style=social&color=white)](https://github.com/nextcloud/forms/stargazers)  
   Privacy-first open-source survey and poll application integrated into Nextcloud Hub, offering anonymous response collection, expiration dates, and CSV/spreadsheet exports.
 
-- **[KoboToolbox (KPI)](https://github.com/kobotoolbox/kpi)** [![GitHub stars](https://img.shields.io/github/stars/kobotoolbox/kpi?style=social&color=white)](https://github.com/kobotoolbox/kpi/stargazers)  
+- **[KoboToolbox (KPI)](https://github.com/kobotoolbox/kpi)** [![GitHub_Stars](https://img.shields.io/github/stars/kobotoolbox/kpi?style=social&color=white)](https://github.com/kobotoolbox/kpi/stargazers)  
   Open-source data collection and survey platform with strong offline support, multilingual questionnaires, and structured analytics.
 
 ---
@@ -157,3 +157,12 @@ Thank you for visiting **Awesome Employee Engagement Surveys**! 🙏 If you foun
 ## ⚠️ Disclaimer
 
 This list is provided for informational and research purposes only. Pricing, free tier limits, valuations, and repository metrics are subject to change by their respective vendors and maintainers.
+
+## ⭐ Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Employee-Engagement-Surveys&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Employee-Engagement-Surveys_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Employee-Engagement-Surveys_growth.svg">
+  </picture>
+</a>
